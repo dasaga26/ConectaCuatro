@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+}
+
+.status {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 8px;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  background: #e8f4f8;
+  border: 3px solid #2c3e50;
+  font-size: 32px;
+  font-weight: bold;
+  height: 60px;
+  width: 60px;
+  margin: 2px;
+  padding: 0;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.square:hover {
+  background: #d0e8f2;
+  transform: scale(1.05);
+}
+
+.square:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.5);
+}
+
+.game-info {
+  min-width: 200px;
+}
+
+.game-info ol {
+  padding-left: 20px;
+  list-style-position: inside;
+}
+
+.game-info li {
+  margin-bottom: 8px;
+}
+
+.game-info button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background 0.3s;
+  width: 100%;
+  text-align: left;
+}
+
+.game-info button:hover {
+  background: #764ba2;
+}
+
+.restart-button {
+  margin-top: 20px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.restart-button:hover {
+  background: #c0392b;
+  transform: scale(1.02);
+}
+
